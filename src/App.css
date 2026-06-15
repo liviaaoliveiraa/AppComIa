@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Gochi+Hand&display=swap');
+
+.font-snoopy {
+  font-family: 'Gochi Hand', cursive;
+}
+
+.font-body {
+  font-family: 'Comic Neue', cursive;
+}
+
+/* Sombras no estilo "desenho animado" (Neo-brutalismo) */
+.comic-shadow {
+  box-shadow: 8px 8px 0px 0px #000000;
+}
+
+.comic-shadow-hover {
+  box-shadow: 12px 12px 0px 0px #000000;
+}
+
+.comic-shadow-sm {
+  box-shadow: 4px 4px 0px 0px #000000;
+}
+
+/* Cor Revel Blue */
+.bg-revel-blue {
+  background-color: #1E3A8A;
+}
+
+.text-revel-blue {
+  color: #1E3A8A;
+}
+
+.border-revel-blue {
+  border-color: #1E3A8A;
+}
+
+/* Efeitos de Título em Quadrinho 3D */
+.comic-text-shadow-red {
+  text-shadow: 
+    3px 3px 0px #000,
+    -1px -1px 0px #000,  
+    1px -1px 0px #000,
+    -1px 1px 0px #000,
+    1px 1px 0px #000,
+    6px 6px 0px #EF4444;
+}
+
+.comic-text-shadow-blue {
+  text-shadow: 
+    3px 3px 0px #000,
+    -1px -1px 0px #000,  
+    1px -1px 0px #000,
+    -1px 1px 0px #000,
+    1px 1px 0px #000,
+    6px 6px 0px #1E3A8A;
+}
+
+/* Zigue-zague idêntico à camisa do Charlie Brown */
+.bg-charlie-zigzag {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='80' viewBox='0 0 120 80'%3E%3Cpath d='M0 60 L30 20 L60 60 L90 20 L120 60 L120 35 L90 -5 L60 35 L30 -5 L0 35 Z' fill='%23000000'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: center;
+}
+
+/* Efeitos de Transição para o Menu */
+.header-logo:hover .header-title {
+  color: #1E3A8A !important;
+}
+
+.nav-link:hover {
+  color: #1E3A8A !important;
+}
+
+.btn-hero:hover {
+  background-color: #1E3A8A !important;
+}
